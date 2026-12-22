@@ -1,0 +1,547 @@
+@media (min-width: 1600px) {
+  .hero {
+    min-height: 0;
+    padding-bottom: 8vw;
+  }
+  .hero .heroInner {
+    margin-top: 9vw;
+  }
+  .search {
+    margin-top: 10vw;
+  }
+  .family {
+    max-width: 850px;
+    right: calc(25% - 425px);
+  }
+}
+@media (max-width: 1150px) {
+  .hero .heroInner {
+    width: 88%;
+  }
+  .hero header {
+    width: 90%;
+  }
+  .projects .sectionTop {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .mediaGrid {
+    gap: 18px;
+  }
+  .mediaGrid .round {
+    top: -60px;
+  }
+  .prev {
+    left: auto;
+    right: 50px;
+  }
+  .next {
+    right: 0;
+  }
+  .four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .markets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .property .body > .button,
+  .markets .body a,
+  .offices .body > div a {
+    font-size: 13px;
+  }
+  .body,
+  .offices .body {
+    font-size: 13px;
+  }
+  .property small,
+  .score span {
+    font-size: 11px;
+  }
+  .benefits .wrap {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .benefits .wrap > div {
+    grid-column: 1/-1;
+  }
+  .benefits .heading {
+    max-width: none;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
+  }
+  .stats > div:nth-child(3) {
+    border: 0;
+  }
+  .stories .wrap {
+    grid-template-columns: 1.8fr 1fr;
+    gap: 18px;
+  }
+  .stories .wrap > div:first-child {
+    grid-column: 1/-1;
+  }
+  .events {
+    grid-template-columns: 1fr 40px;
+  }
+  .events > div:first-child {
+    grid-column: 1/-1;
+  }
+  .questions {
+    grid-template-columns: 1fr;
+  }
+  .questions > div:first-child {
+    border: 0;
+  }
+  .questions > div > svg {
+    width: 72px;
+  }
+  footer {
+    font-size: 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 42px;
+  }
+}
+@media (max-width: 960px) {
+  .hero {
+    min-height: 0;
+    background: #06080a;
+  }
+  .hero:before {
+    opacity: 0.5;
+  }
+  .hero:after {
+    background: linear-gradient(90deg, #000 10%, #0008 47%, transparent 65%);
+  }
+  .family {
+    width: 55%;
+    mask-image:
+      linear-gradient(90deg, transparent, #000 14%),
+      linear-gradient(black 77%, transparent);
+    mask-composite: intersect;
+  }
+  .hero .heroInner {
+    margin-top: 45px;
+  }
+  .intro > p:first-child {
+    font-size: 15px;
+  }
+  .intro h1 span {
+    font-size: 68px;
+  }
+  .intro h1 {
+    font-size: 22px;
+    margin: 14px 0 18px;
+  }
+  .intro > p:last-child {
+    width: 48%;
+    font-size: 14px;
+  }
+  .search {
+    margin-top: 38px;
+  }
+  .fields {
+    padding: 0 2.5%;
+    grid-template-columns: 26% 1fr 26%;
+  }
+  .fields label span {
+    gap: 6px;
+  }
+  .fields select {
+    width: 90%;
+  }
+  .fields input {
+    font-size: 13px;
+  }
+  .partners > div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+  }
+  .partners img {
+    max-width: 100px;
+  }
+  .sectionTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .mediaGrid {
+    grid-template-columns: 1fr;
+  }
+  .mediaGrid .card {
+    gap: 20px;
+  }
+  .mediaText {
+    font-size: 13px;
+  }
+  .mediaText h3 {
+    font-size: 17px;
+  }
+  .benefits .wrap {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .benefits .card,
+  .benefits h3 {
+    font-size: 14px;
+  }
+  .journey li {
+    gap: 5%;
+  }
+  .journey li > div:last-child {
+    gap: 12px;
+  }
+  .journey li span {
+    width: 52px;
+    font-size: 20px;
+  }
+  .journey li h3 {
+    font-size: 17px;
+  }
+  .journey li p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    background: #050606;
+    padding-bottom: 36px;
+  }
+  .heroInner::before,
+  .hero:before {
+    display: none;
+  }
+  .family {
+    width: 100%;
+    max-width: 520px;
+    right: 0;
+    top: 64px;
+    mask-image:
+      linear-gradient(90deg, transparent, #000 14%),
+      linear-gradient(transparent, black 7%, black 48%, transparent 93%);
+  }
+  .hero:after {
+    background: linear-gradient(
+      180deg,
+      #0006,
+      transparent 24%,
+      #050606 calc(min(98vw, 510px) + 50px)
+    );
+  }
+  .hero header > a:first-child {
+    mix-blend-mode: screen;
+  }
+  .hero header {
+    padding-top: 16px;
+    position: relative;
+    z-index: auto;
+  }
+  .hero header > a:last-child {
+    width: 110px;
+    height: 44px;
+    font-size: 13px;
+  }
+  .logo {
+    width: 110px;
+  }
+  .hero .heroInner {
+    width: 90%;
+    margin-top: calc(min(58vw, 285px) + 55px);
+  }
+  .intro > p:first-child {
+    font-size: clamp(12px, 3.7vw, 18px);
+  }
+  .intro h1 {
+    margin: 8px 0 16px;
+    font-size: clamp(22px, 6.4vw, 30px);
+  }
+  .intro h1 span {
+    font-size: clamp(60px, 16vw, 82px);
+  }
+  .intro > p:last-child {
+    width: 100%;
+    max-width: 490px;
+    font-size: 14px;
+  }
+  .search {
+    margin-top: 28px;
+  }
+  .modes {
+    width: 100%;
+    max-width: none;
+  }
+  .modes button {
+    height: 46px;
+    font-size: 16px;
+  }
+  .fields {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 0 0 10px 10px;
+    gap: 12px;
+  }
+  .fields label,
+  .fields label:nth-child(2) {
+    gap: 0;
+    font-size: 13px;
+    padding: 0;
+    border-bottom: 1px solid #ddd;
+  }
+  .fields label:after {
+    display: none;
+  }
+  .fields input,
+  .fields select {
+    font-size: 16px;
+    width: 100%;
+  }
+  .fields .button {
+    min-height: 48px;
+    font-size: 16px;
+  }
+  .partners > div {
+    gap: 12px 16px;
+    padding: 24px 0;
+  }
+  .partners h2 {
+    text-align: center;
+    border: 0;
+    width: 100%;
+    padding: 0;
+  }
+  .partners br {
+    display: none;
+  }
+  .partners br:after {
+    content: " ";
+  }
+  .partners img {
+    max-width: 22%;
+    height: 38px;
+  }
+  .partners button {
+    font-size: 11px;
+    padding: 5px 9px;
+  }
+  .section {
+    padding-block: 46px;
+  }
+  .eyebrow {
+    font-size: 13px;
+  }
+  .heading p:last-child:not(:first-child),
+  .sectionTop > p {
+    font-size: 14px;
+  }
+  .projects nav a:not(.more) {
+    padding: 9px;
+    font-size: 11px;
+  }
+  .markets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .markets .body {
+    padding: 10px;
+    font-size: 11px;
+  }
+  .markets .body a {
+    font-size: 11px;
+    padding: 7px 5px;
+  }
+  .mediaGrid .round {
+    position: static;
+    grid-row: 1;
+  }
+  .mediaGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .mediaGrid .card {
+    grid-column: 1/-1;
+  }
+  .next {
+    justify-self: end;
+  }
+  .consult {
+    padding: 64px 0;
+  }
+  .benefits .wrap {
+    gap: 10px;
+  }
+  .benefits .card {
+    padding: 16px 12px;
+    font-size: 12px;
+  }
+  .stats {
+    gap: 20px 8px;
+    padding: 20px;
+  }
+  .stats > div,
+  .stats > div + div {
+    border: 0;
+    padding: 0;
+    display: block;
+  }
+  .stats svg {
+    width: 28px;
+    height: 28px;
+    margin-bottom: 6px;
+  }
+  .stats strong {
+    font-size: 24px;
+  }
+  .stories .wrap {
+    display: block;
+  }
+  .stories figure {
+    margin-top: 22px;
+  }
+  .stories figcaption {
+    padding: 15px;
+  }
+  .storyList {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .storyList button {
+    display: block;
+    font-size: 10px;
+  }
+  .storyList button > span {
+    display: block;
+    padding: 6px;
+  }
+  .storyList button > span:first-child {
+    width: 100%;
+    aspect-ratio: 1.6;
+  }
+  .storyList b {
+    font-size: 11px;
+  }
+  .events {
+    gap: 14px;
+  }
+  .eventList button:not(:first-child) {
+    display: none;
+  }
+  .advice {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .advice > div:last-child {
+    aspect-ratio: 1.7;
+  }
+  .advice > .heading {
+    padding: 24px;
+  }
+  .advice h2 {
+    font-size: 26px;
+    margin: 15px 0;
+  }
+  .journey ol {
+    padding: 0 0 44px;
+  }
+  .journey li {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .journey li:nth-child(even) .landscape {
+    order: 0;
+  }
+  .journey li:nth-child(odd) > div:last-child {
+    flex-direction: row;
+  }
+  .journey li p {
+    font-size: 14px;
+  }
+  .connect {
+    background-position: bottom center;
+    background-size: 72%;
+    padding: 45px 0 54vw;
+  }
+  .connect h2,
+  .connect p {
+    max-width: none;
+  }
+  .connect h2 {
+    font-size: 30px;
+  }
+  .connect p {
+    margin: 20px 0;
+  }
+  .connect .button {
+    font-size: 15px;
+  }
+  .faq {
+    padding-top: 48vw;
+    background-size: 100% auto;
+    background-image:
+      linear-gradient(transparent 15%, #000 42%), url(/images/help.webp);
+  }
+  .faqInner {
+    width: 90%;
+  }
+  .faq .actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 11px;
+  }
+  .questions {
+    padding: 20px;
+    gap: 16px;
+    margin-top: 38px;
+  }
+  .questions > div:first-child {
+    padding: 0;
+    gap: 12px;
+  }
+  .questions > div > svg {
+    width: 44px;
+  }
+  .questions h3 {
+    font-size: 16px;
+  }
+  .questions summary {
+    font-size: 14px;
+    padding: 12px 0;
+  }
+  footer {
+    padding: 48px 5%;
+    gap: 32px 18px;
+  }
+  footer > div {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 630px) {
+  .four {
+    grid-template-columns: 1fr;
+  }
+  .mediaGrid .card {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .mediaCard > .poster {
+    width: 100%;
+  }
+  .mediaText {
+    padding: 4px 0;
+  }
+  .property .body > .button,
+  .offices .body > div a {
+    min-height: 42px;
+  }
+}
+@media (max-width: 370px) {
+  .markets,
+  .benefits .wrap {
+    grid-template-columns: 1fr;
+  }
+  .actions a {
+    font-size: 10px;
+    padding-inline: 10px;
+  }
+}
